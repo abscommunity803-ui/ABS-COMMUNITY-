@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ABS EDUCATIONAL COMMUNITY</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+    color:#333;
+}
+
+/* Header */
+header{
+    background:linear-gradient(135deg,#001f3f,#004080);
+    color:white;
+    padding:40px 20px;
+    text-align:center;
+}
+
+header h1{
+    font-size:32px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:16px;
+    opacity:0.9;
+}
+
+/* Navbar */
+nav{
+    background:#111;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:15px 20px;
+    font-weight:500;
+    transition:0.3s;
+}
+
+nav a:hover{
+    background:#004080;
+}
+
+/* Container */
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:30px 20px;
+}
+
+/* Card */
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    margin-bottom:25px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h2{
+    margin-bottom:10px;
+    color:#001f3f;
+}
+
+/* Button */
+.btn{
+    display:inline-block;
+    padding:10px 18px;
+    background:#004080;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#002b5c;
+}
+
+/* Footer */
+footer{
+    background:#001f3f;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    header h1{
+        font-size:22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>ABS EDUCATIONAL COMMUNITY</h1>
+    <p>Complete HSC Preparation Platform | Notes | MCQ | Board Questions</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Science</a>
+    <a href="#">Commerce</a>
+    <a href="#">Arts</a>
+    <a href="#">Online Quiz</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <div class="card">
+        <h2>📘 HSC Science Notes</h2>
+        <p>Physics, Chemistry, Higher Math & Biology chapter wise smart notes.</p>
+        <a href="#" class="btn">View Notes</a>
+    </div>
+
+    <div class="card">
+        <h2>📝 Online MCQ Quiz</h2>
+        <p>Practice subject wise MCQ with instant score system.</p>
+        <button class="btn" onclick="startQuiz()">Start Quiz</button>
+    </div>
+
+    <div class="card">
+        <h2>📂 Board Questions & Suggestion</h2>
+        <p>Previous year board questions with solution.</p>
+        <a href="#" class="btn">Download PDF</a>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 ABS EDUCATIONAL COMMUNITY | Designed by Lamha
+</footer>
+
+<script>
+function startQuiz(){
+    let score = 0;
+
+    let q1 = prompt("What is acceleration formula?");
+    if(q1 && q1.toLowerCase() === "change in velocity/time"){
+        score++;
+    }
+
+    let q2 = prompt("Atomic number of Hydrogen?");
+    if(q2 == "1"){
+        score++;
+    }
+
+    alert("Your Score: " + score + "/2");
+}
+</script>
+
+</body>
+</html>
